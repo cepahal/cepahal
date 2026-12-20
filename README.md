@@ -1,4 +1,10 @@
+<div align="center">
+  <img src="./animated-banner.svg" width="100%" alt="Grant Andrews"/>
+</div>
+
 ## Hi there 👋
+
+
 
 <!--
 **cepahal/cepahal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
