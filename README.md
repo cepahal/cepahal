@@ -4,6 +4,12 @@
 
 ## About me
 I'm Grant. I'm currently very interested in creating tools that can help make existing projects better.
+You'll find that nearly all of my projects are public - feel free to take a look! (check out baton)
+
+Feel free to reach out:
+**Personal Email:** grant [dot] anthony [dot] andrews [at] gmail.com
+**X:** @cepahal
+
 
 <p align="center">
   <img
