@@ -20,7 +20,11 @@ Feel free to reach out:
   />
 </p>
 
-<p align="center">
+<p align="left">
+  <img src="./koi/koi.gif" width="256" alt="Grant's GitHub koi" />
+</p>
+
+<p align="right">
   <img
     src="https://api.gitlytics.dev/api/cards/repos-per-language/cepahal.svg?variant=clay&theme=gitlytics-dark"
     width="65%"
